@@ -1,0 +1,6 @@
+---
+- name: Simple Docker Deployment
+  hosts: all
+  tasks:
+    - name: Run the container
+      command: docker run -d -p 80:5000 my-devops-app
